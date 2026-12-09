@@ -1,50 +1,36 @@
-# VRT Garage — AI 101 Midterm Prototype
+# VRT Garage — Final Color-Corrected Release
 
-**Tagline:** Your Vision. Your Build.
+This folder contains the complete VRT Garage demo: homepage, three-car showroom, build studio, My Garage, FAQ, JavaScript, CSS, and 27 local car images.
 
-**Audience:** Car enthusiasts who want to explore vehicles and compare visual styles before planning expensive modifications.
+## Models and customization
 
-**Purpose:** VRT Garage is the first version of a planned virtual automotive customization website. This prototype focuses on an interactive showroom rather than claiming to render real vehicle modifications.
+- **Ford Mustang Shelby GT500** — Street, Sport, Track
+- **Nissan GT-R R35** — Street, Sport, Track
+- **Toyota GR Supra** — Street, Sport, Track
+- Each package includes **Jet Black, Racing Red, and Electric Blue** options.
 
-## Working features
-1. **Vehicle selection:** Choose Shelby GT500, Nissan GT-R R35, or Toyota GR Supra to update the vehicle photo, description, and details.
-2. **Shelby photo gallery:** Browse front and rear reference photos using Next Photo, Previous Photo, overlay arrows, or thumbnails. The GT-R and Supra intentionally have one photo each.
-3. **Website navigation:** Move between Home, Showroom, Customize, My Garage, and About. The Customize and My Garage sections describe future work, not functional editors.
+Each package is a complete original concept car render with its wheels, spoiler and aero already integrated. Its three color options are derived from **that same render**, so clicking a new color does not change the car model, wheel style, spoiler, angle, or background.
 
-## How to run
-1. Download or clone this repository.
-2. Open the folder containing `index.html`, `style.css`, and `script.js` in VS Code.
-3. Right-click `index.html` and select **Open with Live Server** (optional extension), or double-click `index.html` to open it in a browser.
-4. With an internet connection, go to **Showroom**, select the cars, and navigate the Shelby gallery.
+## Launch
 
-There is no build step, database, paid API, or login.
+1. Extract the ZIP completely.
+2. Open this folder in Visual Studio Code.
+3. Right-click `index.html` and use **Open with Live Server**.
+4. In the showroom, click each model; try all three package buttons and three color buttons.
+5. Save a build in My Garage; load it again, remove it, and download a preview.
 
-## Development and GitHub evidence
-- [Issue #1 — Improve Shelby GT500 Gallery Navigation](https://github.com/JusWillx/ai101-midterm-project/issues/1) — closed.
-- [Pull Request #2 — Improve Shelby GT500 Gallery Navigation](https://github.com/JusWillx/ai101-midterm-project/pull/2) — merged.
-- The pull request added a labeled **Next Photo** control. During review, a regression involving two removed event listeners was identified and corrected before merging.
-- Five user-performed browser checks were reported as passing; see [TEST-LOG.md](TEST-LOG.md). Exact test date/browser metadata and screenshot filenames should be recorded when available.
+## Important limitations
 
-## AI assistance
-ChatGPT helped plan the concept, draft HTML/CSS/JavaScript, revise the gallery, and prepare testing and documentation. The student chose the final prototype scope, edited the navigation listeners after code review, tested the gallery, and used GitHub to track the change. See [AI-USE-NOTE.md](AI-USE-NOTE.md). **There is no live AI API in the prototype.**
+- The visuals are AI-generated **concept car renders**, not manufacturer-approved images or exact photographic representations.
+- Jet Black and Electric Blue are **edited variations of a fixed red render**, rather than a live physically based 3D material shader. Some specular highlights naturally remain bright, but painted body panels should not retain the broad unpainted silver regions of previous builds.
+- Wheels, spoilers and body kits switch **as complete Street, Sport and Track packages**, not individual independent parts.
+- Saved builds use your browser's localStorage. There is no user account or cloud sync.
+- Package upgrade prices are illustrative only.
 
-## Limitations
-- Vehicle photographs come from external Wikimedia Commons links and require an internet connection. Links can fail.
-- The black Shelby homepage photo is a different vehicle photograph from the two Shelby showroom views.
-- There is no functioning paint selector, parts configurator, personal photo upload, saved garage, or AI editing.
-- Selected vehicle and gallery state are not persisted after refresh.
-- The offline image-load failure case is documented as a limitation, not as a passed browser test.
+## File structure
 
-## Files and evidence
-- `index.html` — page structure.
-- `style.css` — styling and responsive layout.
-- `script.js` — vehicle selector and gallery.
-- `AGENTS.md` — coding assistant instructions.
-- `AI-USE-NOTE.md` — AI disclosure.
-- `TEST-LOG.md` — five user-reported browser tests and limitation.
-- `ISSUE-AND-PR.md` — tracked development change.
-- `DEMO-SCRIPT.md` — demonstration outline.
-- `evidence/` — place original-gallery, updated-gallery, and merged-PR screenshots here.
-
-## Photo credits
-Images are attributed in the website, with links to their Wikimedia Commons file pages and stated licenses. Check the original file pages before using the imagery outside this class project.
+- `index.html` — entire website
+- `style.css` — responsive styles
+- `script.js` — showroom, customizer, garage, exports
+- `assets/` — 27 local WebP vehicle images, named `model-color-package.webp`
+- `QA-CHECKLIST.md` — validation checks and honest remaining limitations
